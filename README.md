@@ -100,3 +100,14 @@ The Student Managemnt Dashboard is rsponsive and deployed using the github pages
 -Bootstarp
 -Bootstrap Icons
 -Git and GitHub
+
+## Features
+
+- User login page
+- Responsive student dashboard
+- Student statistics cards
+- Search students by name
+- Add new students
+- Delete students with confirmation
+- Form validation
+- Responsive design for mobile, tablet, and desktop
