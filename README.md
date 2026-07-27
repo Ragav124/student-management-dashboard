@@ -92,3 +92,11 @@ StudentHub/
     └── add-student.png
 ## project status
 The Student Managemnt Dashboard is rsponsive and deployed using the github pages
+
+## Technologies used
+-HTML5
+-CSS3
+-Javascript
+-Bootstarp
+-Bootstrap Icons
+-Git and GitHub
