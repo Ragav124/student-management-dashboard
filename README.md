@@ -58,7 +58,11 @@ admin123
 
 ![Dashboard](screenshots/dashboard.png)
 
-### Student List
+### Student List<img width="1920" height="1080" alt="Screenshot 2026-07-27 190438" src="https://github.com/user-attachments/assets/e834404d-3907-4066-b8f0-9fb8e56cf0ea" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-27 190422" src="https://github.com/user-attachments/assets/7fd112cb-cbcd-488a-9e7d-033e410cc4b2" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-27 190403" src="https://github.com/user-attachments/assets/767f666b-6cb9-4a5b-89d1-87d7a0ce182a" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-27 190329" src="https://github.com/user-attachments/assets/c81e82aa-2e7b-46e4-b603-ded5391244d4" />
+
 
 ![Student List](screenshots/students.png)
 
@@ -99,15 +103,4 @@ The Student Managemnt Dashboard is rsponsive and deployed using the github pages
 -Javascript
 -Bootstarp
 -Bootstrap Icons
--Git and GitHub
-
-## Features
-
-- User login page
-- Responsive student dashboard
-- Student statistics cards
-- Search students by name
-- Add new students
-- Delete students with confirmation
-- Form validation
-- Responsive design for mobile, tablet, and desktop
+-Git and GitHub<img width="1920" height="1080" alt="Screenshot 2026-07-27 190454" src="https://github.com/user-attachments/assets/59660f9f-19b4-42af-8d15-74f0dd7615fd" /><img width="1920" height="1080" alt="Screenshot 2026-07-27 190512" src="https://github.com/user-attachments/assets/e24fceeb-3bd4-4301-a46d-17403d030949" />
