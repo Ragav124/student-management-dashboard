@@ -90,3 +90,8 @@ StudentHub/
     ├── dashboard.png
     ├── students.png
     └── add-student.png
+
+## Project Links
+
+- GitHub Repository: Student Management Dashboard
+- Live Website: Deployed using GitHub Pages
