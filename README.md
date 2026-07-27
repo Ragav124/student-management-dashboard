@@ -90,3 +90,5 @@ StudentHub/
     ├── dashboard.png
     ├── students.png
     └── add-student.png
+## project status
+The Student Managemnt Dashboard is rsponsive and deployed using the github pages
